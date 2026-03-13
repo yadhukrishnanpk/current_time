@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  background-color: rgb(174, 173, 173);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Courier New", Courier, monospace;
+}
+.clock-container {
+  border-radius: 20px;
+  transition-duration: 0.5s;
+  
+}
+.clock-container:hover{
+  transform: scale(1.5);
+}
+.clock-name {
+  background-color: rgb(167, 165, 165);
+  font-size: x-large;
+  box-shadow: rgb(89, 89, 89) 5px 5px 10px;
+  color: rgb(27, 27, 27);
+  padding: 10px;
+  border-radius: 20px;
+}
+.clock-name:hover {
+  transform: scale(1);
+  background-color: rgb(255, 255, 255);
+  color: black;
+  transition-duration: 0.5s;
+  cursor: pointer;
+}
+#clock-display {
+  font-size: 5rm;
+  color: rgb(0, 0, 0);
+  border: 2px solid #5fee1c;
+  padding: 2px;
+  border-radius: 10px;
+  text-align: center;
+}
+#clock-display:hover {
+  transform: scale(1);
+  background-color: rgb(255, 255, 255);
+  color: black;
+  transition-duration: 0.5s;
+  cursor: pointer;
+}
